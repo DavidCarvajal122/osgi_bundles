@@ -1,0 +1,4 @@
+org\example\bundleA\Activator.class
+org\example\bundleA\App.class
+org\example\bundleA\service\HelloServiceImpl.class
+org\example\bundleA\service\HelloService.class
